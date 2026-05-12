@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendário de Feriados 2026 | Feriados Nacionais e Estaduais do Brasil</title>
+  <meta name="description" content="Calendário de feriados 2026 com datas nacionais, estaduais e pontos facultativos. Consulte por estado, navegue por mês e imprima em PDF." />
+  <meta name="keywords" content="calendário 2026, feriados 2026, feriados nacionais, feriados estaduais, calendário brasil, ponto facultativo, imprimir calendário" />
+  <meta name="author" content="Calendário Brasil" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#0f6fb0" />
+  <meta name="geo.region" content="BR" />
+  <meta name="geo.placename" content="Brasil" />
+  <link rel="canonical" href="https://www.seudominio.com.br/calendario-feriados-2026" />
+
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Calendário de Feriados 2026 | Brasil" />
+  <meta property="og:description" content="Consulte feriados nacionais e estaduais de 2026 em um calendário moderno, rápido e pronto para impressão." />
+  <meta property="og:url" content="https://www.seudominio.com.br/calendario-feriados-2026" />
+  <meta property="og:site_name" content="Calendário Brasil" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Calendário de Feriados 2026 | Brasil" />
+  <meta name="twitter:description" content="Feriados nacionais e estaduais 2026 organizados por mês e por estado." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Calendário Brasil",
+      "url": "https://www.seudominio.com.br/",
+      "inLanguage": "pt-BR",
+      "description": "Calendário anual com feriados nacionais e estaduais do Brasil.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.seudominio.com.br/calendario-feriados-2026?estado={estado}",
+        "query-input": "required name=estado"
+      }
+    }
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quais são os feriados nacionais de 2026 no Brasil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O calendário apresenta os principais feriados nacionais de 2026, incluindo datas fixas e móveis como Sexta-feira Santa e Corpus Christi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como consultar feriados estaduais em 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Basta selecionar o estado desejado para visualizar feriados estaduais e particularidades locais ao longo do ano."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso imprimir o calendário de feriados em PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, o site possui botão de impressão para gerar uma versão otimizada e salvar em PDF."
+          }
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="brand-panel">
+      <p class="brand-kicker">CALENDÁRIO BRASIL</p>
+      <h1>Agenda Nacional de Feriados</h1>
+      <p class="brand-summary">Consulte o calendário de feriados 2026 do Brasil com visão nacional e estadual, pontos facultativos e opção de impressão.</p>
+      <div class="brand-chips">
+        <span>Nacional + Estadual</span>
+        <span>Impressão/PDF</span>
+      </div>
+    </div>
+
+    <div class="filter-panel">
+      <h2>Seleção</h2>
+
+      <div class="field-grid">
+        <label for="yearSelect">Ano</label>
+        <select id="yearSelect" aria-label="Selecionar ano"></select>
+      </div>
+
+      <div class="field-grid">
+        <label for="stateSelect">Estado</label>
+        <select id="stateSelect" aria-label="Selecionar estado"></select>
+      </div>
+
+      <div class="view-toolbar" aria-label="Opções de visualização">
+        <div class="view-mode" role="group" aria-label="Quantidade de meses">
+          <button class="mode-button active" data-months="12">12 meses</button>
+          <button class="mode-button" data-months="3">3 meses</button>
+          <button class="mode-button" data-months="1">1 mês</button>
+        </div>
+
+        <div class="range-nav" aria-label="Navegação entre meses">
+          <button id="prevRangeButton" class="ghost-button" aria-label="Mostrar meses anteriores">Anterior</button>
+          <span id="rangeLabel">Ano completo</span>
+          <button id="nextRangeButton" class="ghost-button" aria-label="Mostrar próximos meses">Próximo</button>
+        </div>
+
+        <button id="printButton" class="print-button" aria-label="Imprimir ou salvar em PDF">Imprimir/PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="seo-intro" aria-label="Introdução do calendário de feriados">
+      <h2>Calendário de Feriados 2026 do Brasil</h2>
+      <p>Este calendário foi criado para facilitar o planejamento anual com <strong>feriados nacionais</strong>, <strong>feriados estaduais</strong> e <strong>pontos facultativos</strong>. Use os filtros de ano e estado para encontrar rapidamente as datas mais importantes para viagens, trabalho, estudos e organização pessoal.</p>
+    </section>
+
+    <nav class="tabs" aria-label="Modos de visualização">
+      <button class="tab-button active" data-tab="national">Painel Nacional</button>
+      <button class="tab-button" data-tab="state">Painel por Estado</button>
+    </nav>
+
+    <section id="nationalTab" class="tab-content active">
+      <div class="tab-shell national-shell">
+        <section class="calendar-column">
+          <div class="legend">
+            <span><i class="dot national"></i> Feriado nacional</span>
+            <span><i class="dot optional"></i> Ponto facultativo</span>
+          </div>
+          <div id="nationalCalendar" class="calendar-grid"></div>
+        </section>
+
+        <aside class="event-column list-panel">
+          <h2>Linha do Tempo Nacional</h2>
+          <ul id="nationalHolidayList"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="stateTab" class="tab-content">
+      <div class="tab-shell">
+        <aside class="event-column list-panel">
+          <h2 id="statePanelTitle">Feriados Estaduais</h2>
+          <ul id="stateHolidayList"></ul>
+          <p class="disclaimer">
+            Atenção: feriados estaduais podem ser alterados por lei local e decretos anuais.
+          </p>
+        </aside>
+
+        <section class="calendar-column">
+          <div class="legend">
+            <span><i class="dot national"></i> Nacional</span>
+            <span><i class="dot state"></i> Estadual</span>
+            <span><i class="dot optional"></i> Facultativo</span>
+          </div>
+          <div id="stateCalendar" class="calendar-grid"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="seo-content" aria-label="Conteúdo complementar para busca orgânica">
+      <article class="seo-card">
+        <h2>Como usar o calendário de feriados</h2>
+        <p>Selecione o ano e a unidade federativa para visualizar o período desejado. Você pode alternar entre 12 meses, 3 meses ou 1 mês para uma navegação mais rápida.</p>
+      </article>
+
+      <article class="seo-card">
+        <h2>Feriados nacionais e estaduais atualizados</h2>
+        <p>As datas nacionais seguem o calendário oficial brasileiro e os feriados estaduais mostram as particularidades de cada região, ajudando no planejamento de agendas e folgas.</p>
+      </article>
+
+      <article class="seo-card">
+        <h2>Imprimir calendário de feriados em PDF</h2>
+        <p>Use o botão de impressão para gerar uma versão limpa do calendário e salvar em PDF. Essa função é útil para equipes, escolas, escritórios e planejamento familiar.</p>
+      </article>
+    </section>
+
+    <section class="faq" aria-label="Perguntas frequentes">
+      <h2>Perguntas Frequentes</h2>
+      <details>
+        <summary>Quais datas o calendário mostra?</summary>
+        <p>O sistema mostra feriados nacionais, feriados estaduais e pontos facultativos em visualização mensal e anual.</p>
+      </details>
+      <details>
+        <summary>Os feriados estaduais variam conforme o estado?</summary>
+        <p>Sim. Cada estado possui particularidades legais e datas comemorativas próprias exibidas no painel por estado.</p>
+      </details>
+      <details>
+        <summary>Como imprimir o calendário para compartilhar?</summary>
+        <p>Clique em Imprimir/PDF para abrir o fluxo de impressão otimizado e salvar o calendário no seu dispositivo.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>Calendário inteligente para planejamento anual de feriados no Brasil.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
